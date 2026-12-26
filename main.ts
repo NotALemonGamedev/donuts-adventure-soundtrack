@@ -15,5 +15,6 @@ namespace audio {
     export const _1800degreesc = hex``
 }
 
+//%promise
 //%shim=AudioContextManager::playBufferAsync
 function PlaySong(Song: Buffer) {}
