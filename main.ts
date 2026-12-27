@@ -1,5 +1,9 @@
 namespace audio {
     //%jres
+    export const theadventurebegins = hex``
+    //%jres
+    export const stageclear = hex``
+    //%jres
     export const grassyhills = hex``
     //%jres
     export const drearyskies = hex``
