@@ -1,6 +1,6 @@
 {
     "name": "Donut's Adventure Soundtrack",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "description": "",
     "dependencies": {
         "device": "*"
