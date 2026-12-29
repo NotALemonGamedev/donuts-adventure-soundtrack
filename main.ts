@@ -22,3 +22,6 @@ namespace audio {
 //%promise
 //%shim=AudioContextManager::playBufferAsync
 function PlaySong(Song: Buffer) {}
+
+//%shim=AudioContextManager::stopAll
+function StopSong(): void { return }
